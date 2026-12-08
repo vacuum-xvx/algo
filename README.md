@@ -8,3 +8,4 @@
 - [Куча](heap/)
 - [Бинарные деревья поиска](binary_search_tree/)
 - [Графы](graphs/)
+- [Взвешенные графы](weighted_graphs/)
